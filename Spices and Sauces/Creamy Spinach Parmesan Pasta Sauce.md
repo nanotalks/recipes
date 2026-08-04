@@ -24,7 +24,7 @@
 ## 3. Simmer and Blend
 |<!-- -->|<!-- -->|
 |---|---|
-| **2 cups** of heavy cream | **1/8 tsp** of ground nutmeg |
+| **2 cups** of heavy cream | **Pinch** of ground nutmeg |
 | **150g** of Parmesan cheese, finely grated | **1 tbsp** of lemon juice |
 
 1. Add heavy cream and ground nutmeg to the saucepan.
