@@ -1,6 +1,6 @@
 # Creamy Spinach Parmesan Pasta Sauce
 
-## 1. Shopping List (serves 6)
+## 1. Shopping List (serves 8)
 - [ ] Unsalted butter
 - [ ] 2 cups of heavy cream
 - [ ] 150g of Parmesan cheese
