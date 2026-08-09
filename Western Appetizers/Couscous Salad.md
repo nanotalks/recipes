@@ -1,4 +1,4 @@
-# Kid-Friendly Green Couscous Salad
+# Couscous Salad
 
 ## 1. Shopping List (Serves 4)
 - [ ] 1 cup of baby spinach
