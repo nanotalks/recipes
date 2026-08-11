@@ -35,7 +35,7 @@
 ## 3. Dress and Serve
 |<!-- -->|<!-- -->|
 |---|---|
-| **2 tbsp** of olive oil | **1** lemon, juiced |
+| **2 tbsp** of olive oil | **1/2** lemon, juiced |
 | **1 tsp** of honey | **pinch** of salt |
 
 1. Whisk of olive oil, lemon juice, honey and salt in a small bowl until combined.
