@@ -18,8 +18,8 @@
 |<!-- -->|<!-- -->|
 |---|---|
 | **1 cup** of broth | **1 tbsp** of olive oil |
-| **1/4 tsp** of salt | | **1/2 cup** of frozen peas, thawed | 
-| **1/2 cup** of corn kernels | **1 cup** of couscous |
+| **pinch** of salt | **1/2 cup** of frozen peas, thawed | 
+| **1/2 cup** of frozen corn, thawed | **1 cup** of couscous |
 | **1 cup** of baby spinach, finely chopped | **1/2 cup** of parsley, finely chopped |
 | **1** cucumber, finely diced | **1/4 cup** of dried cranberries | 
 
@@ -35,8 +35,8 @@
 ## 3. Dress and Serve
 |<!-- -->|<!-- -->|
 |---|---|
-| **2 tbsp** of olive oil | **1** lemon, juiced |
-| **1 tsp** of honey | **1/4 tsp** of salt |
+| **2 tbsp** of olive oil | **1/2** lemon, juiced |
+| **1 tsp** of honey | **pinch** of salt |
 
 1. Whisk of olive oil, lemon juice, honey and salt in a small bowl until combined.
 2. Pour the dressing over the salad and toss.
