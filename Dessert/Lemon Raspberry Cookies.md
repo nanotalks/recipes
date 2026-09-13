@@ -1,13 +1,13 @@
 # Lemon Raspberry Cookies
 
 ## 1. Shopping List
-- [ ] **½ cup** butter
+- [ ] **1/2 cup** butter
 - [ ] **1** large egg
 - [ ] **1.5 cups** fresh raspberries
 - [ ] 1 lemon zest
 - [ ] **1.5 cups** all-purpose flour
 - [ ] Artificial vanilla extract
-- [ ] **½ cup** granulated sugar
+- [ ] **1/2 cup** granulated sugar
 - [ ] Salt
 - [ ] Baking powder
 - [ ] Baking soda
@@ -15,11 +15,11 @@
 ## 2. Mixing and Preparation
 |<!-- -->|<!-- -->|
 |---|---|
-| **½ cup** butter, softened | **½ cup** granulated sugar |
-| **1** large egg | **½ tsp** artificial vanilla extract |
-| **¼ tsp** salt | **1** lemon, zested and juiced |
-| **¼ tsp** baking powder | **¼ tsp** baking soda |
-| **1.5 cups** all-purpose flour | **1.5 cups** fresh raspberries |
+| **1/2 cup** of butter, softened | **1/2 cup** of granulated sugar |
+| **1** large egg | **1/2 tsp** artificial vanilla extract |
+| **pinch** of salt | **1** lemon, zested and juiced |
+| **pinch** of baking powder | **pinch** of baking soda |
+| **1.5 cups** of all-purpose flour | **1.5 cups** of fresh raspberries |
 
 1. Preheat oven to 350°F.
 2. Mix butter and sugar together in a stand mixer set on medium, until light and fluffy, approximately 3 minutes.

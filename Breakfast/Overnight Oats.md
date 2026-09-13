@@ -13,7 +13,7 @@
 ## 2. Mix
 
 | <!-- --> | <!-- --> |
-| :-- | :-- |
+| --- | --- |
 | **3 tbsp** rolled oats | **3 tbsp** yogurt |
 | **3 tbsp** milk | **1 tsp** chia seeds |
 | **1 tsp** maple syrup | **2-3 tsp** of other mix-ins *(optional)* |
